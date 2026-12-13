@@ -1,0 +1,5 @@
+a4e2303adf54faf1766f675c73d55dc5b9e112a2ca457ca2e7a8d7d7e4c8da85  IORegistryExplorer-2.1.dmg
+2c3607f5473f9e12aa02e53fe8e30e985619fde47ed20c4c928a85601708c404  IORegistryExplorer-3.0.2-XCode_12.5.dmg
+135710fabd3a717388638f79bbd61661f7f797b260d35676aafbba26e173b2f6  IORegistryExplorer-3.0.2-XCode_13.2.dmg
+2b211d81e8882fc5a42f409059f2732218bda2be3f9557de9aa0eb3f4f8bcd87  IORegistryExplorer-3.0.2-XCode_14.2.dmg
+1cdb2e1a82b8704b71ca8c3e3baf43b31cd77202ce06533ddb3b2a771f2a4080  IORegistryExplorer-3.0.2-XCode_16.2.dmg
