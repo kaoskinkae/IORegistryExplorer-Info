@@ -4,6 +4,8 @@
 
 [Crash report](#two-crashes-on-tahoe) · [Downloads](#downloads) · [Alternatives](#alternatives) · [Download this guide and checksums](https://github.com/kaoskinkae/IORegistryExplorer-Info/archive/refs/heads/main.zip)
 
+[Spanish localization for 3.0.2 (14)](https://github.com/kaoskinkae/IORegistryExplorer-es) · [Instalación en castellano](https://github.com/kaoskinkae/IORegistryExplorer-es/blob/main/INSTALACION.md). This community translation does not fix the Tahoe crash.
+
 ## Two crashes on Tahoe
 
 **The reporter experienced crashes on every IORegistryExplorer version they tried on macOS Tahoe.** The exact set of packages tested is unknown. Two local macOS diagnostic reports independently document crashes of **3.0.2 (build 14)** on **macOS Tahoe 26.7.3 (25G342)**, running natively on Intel x86-64 on December 13, 2026.
